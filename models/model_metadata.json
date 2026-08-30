@@ -1,0 +1,44 @@
+{
+  "best_model": "Linear Regression",
+  "features": [
+    "server_workload_pct",
+    "ambient_temperature_c",
+    "humidity_pct",
+    "cooling_load_pct",
+    "water_flow_l_min",
+    "tank_level_pct",
+    "reused_water_l",
+    "hour",
+    "weekday",
+    "month",
+    "weekend",
+    "lag_1",
+    "lag_24",
+    "rolling_mean_3",
+    "rolling_mean_24",
+    "workload_cooling_interaction",
+    "temp_cooling_interaction",
+    "water_flow_cooling_ratio",
+    "tank_level_risk"
+  ],
+  "scores": {
+    "Linear Regression": {
+      "MAE": 0.0,
+      "RMSE": 0.0,
+      "R2": 1.0,
+      "MAPE": 0.0
+    },
+    "Random Forest": {
+      "MAE": 0.0,
+      "RMSE": 0.0,
+      "R2": 1.0,
+      "MAPE": 0.0
+    },
+    "XGBoost": {
+      "MAE": 0.0,
+      "RMSE": 0.0,
+      "R2": 1.0,
+      "MAPE": 0.0
+    }
+  }
+}
